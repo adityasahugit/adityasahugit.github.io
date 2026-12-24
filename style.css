@@ -68,10 +68,11 @@ h1 span{color:var(--orange)}
 .social{gap:8px;color:#d9d5d1;line-height:1.7;font-size:14px;letter-spacing:-.2px;font-weight:500}
 .social .i{width:16px;height:16px;color:var(--dim)}
 .social:hover .i{color:var(--orange);transform:translate(1px,-1px)}
-.social .github,.social .linkedin,.social .orcid{filter:saturate(0) brightness(1.15)}
+.social .linkedin{filter:brightness(0) invert(1)}
+.social .github,.social .orcid{filter:saturate(0) brightness(1.15)}
 .social .huggingface{filter:grayscale(1) brightness(1.15);width:21px;height:21px}
 .social:hover{color:var(--orange)}
-.social:hover .brand{filter:none}
+.social:hover .brand:not(.linkedin){filter:none}
 .research .sources{column-gap:clamp(15px,1.7vw,26px)}
 @container publication (max-width:440px){
   .research .sources{display:grid;grid-template-columns:max-content max-content;gap:5px 24px}
